@@ -72,6 +72,3 @@ to this:
 * "end_only": if less than 50% of all samples are corrupted and corrupted samples
   are only in the last third of the dataset
 ```
-
-# Pingouin function reference
-intersphinx_mapping
